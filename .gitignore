@@ -1,0 +1,15 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Node.js (for the backend when it is added)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local/editor/OS files
+.vscode/
+.DS_Store
+Thumbs.db
